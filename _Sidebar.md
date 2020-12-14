@@ -2,7 +2,7 @@
 
 [**Getting Started**](https://github.com/eapowertools/sportal/wiki/Getting-Started)  
 
-**Usage**  
+**Advanced Usage**  
     - [Change Listening Port](https://github.com/eapowertools/sportal/wiki/Change-Listening-Port)  
     - [Customize Users](https://github.com/eapowertools/sportal/wiki/Customize-Users)
 
