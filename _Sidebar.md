@@ -6,4 +6,4 @@
     - [Change Listening Port](https://github.com/eapowertools/sportal/wiki/Change-Listening-Port)  
     - [Customize Users](https://github.com/eapowertools/sportal/wiki/Customize-Users)
 
-[**Examples**](https://github.com/eapowertools/sportal/wiki/Example-Tenant-Setup)
+[**Example Tenant Setup**](https://github.com/eapowertools/sportal/wiki/Example-Tenant-Setup)
