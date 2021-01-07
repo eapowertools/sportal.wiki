@@ -18,8 +18,8 @@ Spaces are the mechanism that we will use to organize apps, links, and in some c
 ### Example of a **Shared Space** being used to execute an analytics project  
 
 ![Shared Space](imgs/shared_space.png)  
-In this example, we have a shared space with a single app currently being worked on. The **Marketing** group has view access to the Space. They can see the app, and theu can view the sheets that have been made public. They can also see the link to the Project SoW. Anyone with the group **Qlik Developer** or **External Consultant** can view the app, create sheets, and build applications in the space. They also have access to a Google BigQuery data connection, and a spreadsheet that has been uploaded to the space.  
-<br>
+In this example, we have a shared space with a single app currently being worked on. The **Marketing** group has view access to the Space. They can see the app, and they can view the sheets that have been made public. They can also see the link to the Project SoW. Anyone with the group **Qlik Developer** or **External Consultant** can view the app, create sheets, and build applications in the space. They also have access to a Google BigQuery data connection, and a spreadsheet that has been uploaded to the space.  
+
 <br>
 
 ### Example of a **Managed Space** being used to store Sales apps
@@ -36,7 +36,7 @@ Sportal can also be utilized to easily show the below developer workflow/applica
 
 1. Use an IT Persona to create an app in Dev, and publish to Test.
 2. Grant a business persona access to Test.
-3. Use the business person to access the app.
+3. Use the business persona to access the app.
 4. Use an IT manager / developer persona to remove from Test, migrate the app to the Prod space, and then publish the app from Prod to the relevant managed space(s)
 
 <br> 
