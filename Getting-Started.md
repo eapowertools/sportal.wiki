@@ -16,4 +16,10 @@
 1) The first thing do once Sportal is running is to click on the setting icon on the bottom right of the screen, the setting pane should appear.  
 ![Empty Settings Pane](imgs/emptySettingsPane.png)  
 
-2) 
+2) Moving over to the management console in your tenant, goto the `Integration -> Web` page and create a new web integration. You can put any value as the name, but you must put the sportal URL as an origin. By default, this is `http://localhost:8080`, it will only change if you have changed the listening port.  
+![Web Integration](imgs/webIntegration.png)  
+
+3) After adding the origin and clicking create, a new web integration will appear, you can copy the ID by clicking the 3 horizontal dots on the right, and selecting `Copy ID`.  
+![Copy ID](imgs/copyID.png)  
+
+4)
