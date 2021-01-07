@@ -1,4 +1,4 @@
-Here is an example `users.json` file you can copy and edit to create your own users in sportal!
+Here is an example `users.json` file you can copy and edit to create your own users in Sportal!
 
 ```
 [

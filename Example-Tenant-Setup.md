@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting your Tenant Ready for Sportal
 
 ### Pre-requisites before configuring your tenant assets and governance (see [Getting Started](https://github.com/eapowertools/sportal/wiki/Getting-Started))
@@ -26,4 +27,3 @@ In this example, we have a shared space with a single app currently being worked
 ### Example of a **Managed Space** being used to store Sales apps
 ![Managed Space](imgs/managed_space.png)
 In this example, we have a managed space dedicated to sales information. Anyone in the **Sales**, **Marketing**, or **Executive** groups can see all apps and links. **Sales** can also create their own sheets in the apps (if they have a Professional license) because they have been given the __contribute role__ in the space. Anyone in the **Qlik Developers** group can publish content, and manage access to the space.
-
