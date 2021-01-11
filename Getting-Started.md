@@ -25,7 +25,7 @@
 4) After adding the origin and clicking create, a new web integration will appear, you can copy the ID by clicking the 3 horizontal dots on the right, and selecting `Copy ID`.  
 ![Copy ID](imgs/copyID.png)  
 
-5) You can then paste this Web Integration ID into your settings pane in Sportal. You can also type your hostname into the first field in the settings pane.  
+5) You can then paste this Web Integration ID into your settings pane in Sportal.  
 ![Settings Pane - part 1](imgs/settingsHalf.png)  
 
 6) The last part of the configuration is creating a new JWT Identity Provider. You will need to goto `Configuration -> Identity provider` and create a new one. The type you will choose should be `JWT`. *If this is not an option, you do not have JWT enabled on your tenant and please see the prerequisites*  
