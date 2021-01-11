@@ -31,6 +31,7 @@
 6) The last part of the configuration is creating a new JWT Identity Provider. You will need to goto `Configuration -> Identity provider` and create a new one. The type you will choose should be `JWT`. *If this is not an option, you do not have JWT enabled on your tenant and please see the prerequisites*  
 
 7) The next step is to then copy the unique certificate that has been generated in the Sportal settings page, and pasting that into the `JWT - Certificate` field on the Create identity provider configuration panel.  
+*note that you do want to copy the ENTIRE string from the Sportal settings page*  
 ![JWT configuration](imgs/jwtConfig.png)  
 
 8) After clicking create you will be given an `Issuer` and `Key ID`. These both need to go into their respective fields on the Sportal configuration page. Note if you miss these values, you can see them by editing the IdP configuration.
