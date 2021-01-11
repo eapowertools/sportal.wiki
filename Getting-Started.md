@@ -17,23 +17,25 @@
 1) The first thing do once Sportal is running is to click on the setting icon on the bottom right of the screen, the setting pane should appear.  
 ![Empty Settings Pane](imgs/emptySettingsPane.png)  
 
-2) Moving over to the management console in your tenant, goto the `Integration -> Web` page and create a new web integration. You can put any value as the name, but you must put the Sportal URL as an origin. By default, this is `http://localhost:8080`, it will only change if you have changed the listening port.  
+2) Once the setting pane appears, you can go ahead and enter in your tenant hostname (example: `jesseparis.us.qlikcloud.com`).  
+
+3) Moving over to the management console in your tenant, goto the `Integration -> Web` page and create a new web integration. You can put any value as the name, but you must put the Sportal URL as an origin. By default, this is `http://localhost:8080`, it will only change if you have changed the listening port.  
 ![Web Integration](imgs/webIntegration.png)  
 
-3) After adding the origin and clicking create, a new web integration will appear, you can copy the ID by clicking the 3 horizontal dots on the right, and selecting `Copy ID`.  
+4) After adding the origin and clicking create, a new web integration will appear, you can copy the ID by clicking the 3 horizontal dots on the right, and selecting `Copy ID`.  
 ![Copy ID](imgs/copyID.png)  
 
-4) You can then paste this Web Integration ID into your settings pane in Sportal. You can also type your hostname into the first field in the settings pane.  
+5) You can then paste this Web Integration ID into your settings pane in Sportal. You can also type your hostname into the first field in the settings pane.  
 ![Settings Pane - part 1](imgs/settingsHalf.png)  
 
-5) The last part of the configuration is creating a new JWT Identity Provider. You will need to goto `Configuration -> Identity provider` and create a new one. The type you will choose should be `JWT`. *If this is not an option, you do not have JWT enabled on your tenant and please see the prerequisites*  
+6) The last part of the configuration is creating a new JWT Identity Provider. You will need to goto `Configuration -> Identity provider` and create a new one. The type you will choose should be `JWT`. *If this is not an option, you do not have JWT enabled on your tenant and please see the prerequisites*  
 
-6) The next step is to then copy the unique certificate that has been generated in the Sportal settings page, and pasting that into the `JWT - Certificate` field on the Create identity provider configuration panel.  
+7) The next step is to then copy the unique certificate that has been generated in the Sportal settings page, and pasting that into the `JWT - Certificate` field on the Create identity provider configuration panel.  
 ![JWT configuration](imgs/jwtConfig.png)  
 
-7) After clicking create you will be given an `Issuer` and `Key ID`. These both need to go into their respective fields on the Sportal configuration page. Note if you miss these values, you can see them by editing the IdP configuration.
+8) After clicking create you will be given an `Issuer` and `Key ID`. These both need to go into their respective fields on the Sportal configuration page. Note if you miss these values, you can see them by editing the IdP configuration.
 
-8) At this point, you can click `Save` on your QCS Tenant Settings page in Sportal and Sportal is ready to be used! Click the arrows on any user to login as that user against your SaaS tenant.  
+9) At this point, you can click `Save` on your QCS Tenant Settings page in Sportal and Sportal is ready to be used! Click the arrows on any user to login as that user against your SaaS tenant.  
 ![Fully configured](imgs/settingsDone.png)  
 
 *note: after you have saved your settings, a `tenantData.tdf` will appear wherever you have your sportal.exe file. This file is where your settings are saved to, so you cannot delete it or you will need to reconfigure your tenant.*  
