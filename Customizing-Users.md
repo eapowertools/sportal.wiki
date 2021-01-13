@@ -16,11 +16,11 @@ The format for a file to load a single users looks as followed:
 ```
 
 The fields are as followed:  
-- **subject**  *(optional)*
-        gklfgkd  
-- **name**  *(manditory)*
+- **subject**  *(optional)*  
+    The subject is the unique identifier for a user within your SaaS tenant. This is the field that is used to determine uniqueness for mananging licenses and roles. If none is supplied, a subject will be generated from the **name** field.    
+- **name**  *(manditory)*  
         The name!  
-- **email**  *(optional)*
+- **email**  *(optional)*  
         The email!  
 
 Here is an example `users.json` file you can copy and edit to create your own users in Sportal!
