@@ -16,11 +16,11 @@ The format for a file to load a single users looks as followed:
 ```
 
 The fields are as followed:  
-- **subject**  
+- **subject**  *(optional)*
         gklfgkd  
-- **name**  
+- **name**  *(manditory)*
         The name!  
-- **email**  
+- **email**  *(optional)*
         The email!  
 
 Here is an example `users.json` file you can copy and edit to create your own users in Sportal!
