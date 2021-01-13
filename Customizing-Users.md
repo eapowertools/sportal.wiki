@@ -30,6 +30,7 @@ The fields are as followed:
     Images can either be a base64 encoded .png string, OR a filename pointing to an image relative to the location of the file. The following file types are supported: `.jpg`, `.jpeg`, `.png`, `.tiff`, and `.bmp`.  
 - **groups**  *(manditory)*  
     The groups are arguably the most important part of the configuration file. They determine what groups get passed your SaaS tenant (which will then determine access among other things).  
+
 <br><br>
 Below is the default `users.json` file that is embedded in Sportal. If no file is provided, the following is what gets used. It also provides a good template if you want to customize the existing default users.  
 
