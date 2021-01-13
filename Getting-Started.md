@@ -11,7 +11,7 @@
 
 *if you are looking for a release for another operating system, please reach out to the package owner*  
 
-2)  For both Windows and osX, simply just download the respective file, and double click on it to get it running. After that, open your browser of choice and navigate to `http://localhost:8008`. Below are operating specific instructions as well as if you want to run Sportal via the command line.  
+2)  For both Windows and osX, simply just download the respective file, and double click on it to get it running. After that, open your browser of choice and navigate to `http://localhost:8008`. Below are operating specific instructions as well as if you want to run Sportal via the command line/terminal.  
     #### Windows  
     - The first time you run the application, you may get a Windows Defender popup - select `More Info -> Run Anyway`. You should not be prompted for this again.  
     - To run sportal via command line, simply navigate to the folder where the executable resides and enter `sportal.exe` into the prompt.  
