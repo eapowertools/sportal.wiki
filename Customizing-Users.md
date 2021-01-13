@@ -31,7 +31,7 @@ The fields are as followed:
 - **groups**  *(manditory)*  
     The groups are arguably the most important part of the configuration file. They determine what groups get passed your SaaS tenant (which will then determine access among other things).  
 
-Below is the default `users.json` file that is embedded in Sportal. If not file is provided, the following is what gets used. It also provides a good template if you want to customize the existing default users.  
+Below is the default `users.json` file that is embedded in Sportal. If no file is provided, the following is what gets used. It also provides a good template if you want to customize the existing default users.  
 
 ```
 [
