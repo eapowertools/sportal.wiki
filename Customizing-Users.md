@@ -1,3 +1,21 @@
+When it comes to customizing the users shown in Sportal, you can supply a `users.json` file along side the executable which will then get loaded to propogate the portal. The `users.json` file must a JSON formatted document that outlines the users to be shown.  
+
+The format for a file to load a single users looks as followed:  
+```
+[
+    {
+        'subject': 'anyValueHere',
+        'name': 'Example Name',
+        'email': 'example.name@email.com',
+        'title': 'Sportal User',
+        'biography': 'As a Sportal user, I want to be able to demo Sportal!',
+        'image': 'myImage.jpg',
+        'groups': ['group1', 'group2']
+    }
+]
+```
+
+
 Here is an example `users.json` file you can copy and edit to create your own users in Sportal!
 
 ```
