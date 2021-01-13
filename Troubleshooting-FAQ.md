@@ -1,2 +1,2 @@
-**Where do I find my license key? I just have a Signed License Token!**  
-> The signed license token is actually just a JSON Web Token which has the license key (in format `0000 0000 0000 0000`) embedded in it. To get your license key FROM your Signed License Token, you can decode it on your machine or via [http://rd-ghd-sld.rdlund.qliktech.com:3000/](http://rd-ghd-sld.rdlund.qliktech.com:3000/).  
+**Where do I find my license number? I just have a Signed License Token!**  
+> The signed license token is actually just a JSON Web Token which has the license number (in format `0000 0000 0000 0000`) embedded in it. To get your license number FROM your Signed License Token, you can decode it on your machine or via [http://rd-ghd-sld.rdlund.qliktech.com:3000/](http://rd-ghd-sld.rdlund.qliktech.com:3000/).  
