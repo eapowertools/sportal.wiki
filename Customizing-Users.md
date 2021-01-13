@@ -27,11 +27,11 @@ The fields are as followed:
 - **biography**  *(optional)*  
     This free form text field is a little snippit that appears in Sportal to give some information around a user, if left blank, nothing will appear.  
 - **image**  *(optional)*  
-        The email!  
+    Images can either be a base64 encoded .png string, OR a filename pointing to an image relative to the location of the file. The following file types are supported: `.jpg`, `.jpeg`, `.png`, `.tiff`, and `.bmp`.  
 - **groups**  *(manditory)*  
-        The email!  
+    The groups are arguably the most important part of the configuration file. They determine what groups get passed your SaaS tenant (which will then determine access among other things).  
 
-Here is an example `users.json` file you can copy and edit to create your own users in Sportal!
+Below is the default `users.json` file that is embedded in Sportal. If not file is provided, the following is what gets used. It also provides a good template if you want to customize the existing default users.  
 
 ```
 [
