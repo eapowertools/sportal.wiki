@@ -12,11 +12,11 @@
 *if you want a release for another operating system, please reach out to the package owner*  
 
 2)  
-##### Windows  
+#### Windows  
 Once sportal.exe is downloaded, you can double click the executable to lauch the application. A window should appear with some text, and at that point you can open a web browser and navigate to `http://localhost:8080`.  
 *note: the first time you run the application, you may get a Windows Defender popup - select More Info -> Run Anyway. You should not be prompted for this again.*  
 
-##### OsX
+#### OsX
 fdksljfksd  
 
 
