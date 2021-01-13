@@ -11,13 +11,13 @@
 
 *if you want a release for another operating system, please reach out to the package owner*  
 
-2)  For both Windows and Osx, simply just download the respective file, and double click on it to get it running. After that, open your browser of choice and navigate to `http://localhost:8008`. Below are operating specific instructions as well as if you want to run Sportal via the command line.  
+2)  For both Windows and osX, simply just download the respective file, and double click on it to get it running. After that, open your browser of choice and navigate to `http://localhost:8008`. Below are operating specific instructions as well as if you want to run Sportal via the command line.  
     #### Windows  
-    The first time you run the application, you may get a Windows Defender popup - select More Info -> Run Anyway. You should not be prompted for this again.  
-    To run sportal via command line, simply navigate to the folder where the executable resides and enter `sportal.exe` into the prompt.  
+    - The first time you run the application, you may get a Windows Defender popup - select More Info -> Run Anyway. You should not be prompted for this again.  
+    - To run sportal via command line, simply navigate to the folder where the executable resides and enter `sportal.exe` into the prompt.  
 
-    #### OsX
-    To launch sportal on a Mac, open a command prompt and run `./sportal` in the folder the downloaded binary file is in. You can then navigate to `http://localhost:8080` in your browser of choice.
+    #### osX
+    - To launch sportal on a Mac via the terminal, open a new terminal window and run `./sportal` in the folder the downloaded binary file resides in.  
 
 
 *if you already have an application running on port 8080, or would like to specify a different port, see [Change Listening Port](https://github.com/eapowertools/sportal/wiki/Change-Listening-Port) on the right.*  
