@@ -11,9 +11,16 @@
 
 *if you want a release for another operating system, please reach out to the package owner*  
 
-2) Once sportal.exe is downloaded, you can double click the executable to lauch the application.A window should appear with some text, and at that point you can open a web browser and navigate to `http://localhost:8080`.  
-*important: the first time you run the application, you may get a Windows Defender popup - select More Info -> Run Anyway. You should not be prompted for this again.*  
-*note: if you already have an application running on port 8080, or would like to specify a different port, see [Change Listening Port](https://github.com/eapowertools/sportal/wiki/Change-Listening-Port) on the right.*  
+2)  
+###Windows  
+Once sportal.exe is downloaded, you can double click the executable to lauch the application. A window should appear with some text, and at that point you can open a web browser and navigate to `http://localhost:8080`.  
+*note: the first time you run the application, you may get a Windows Defender popup - select More Info -> Run Anyway. You should not be prompted for this again.*  
+
+###OsX
+fdksljfksd  
+
+
+*if you already have an application running on port 8080, or would like to specify a different port, see [Change Listening Port](https://github.com/eapowertools/sportal/wiki/Change-Listening-Port) on the right.*  
 
 ## Setting up Sportal for a tenant  
 
