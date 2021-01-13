@@ -6,8 +6,8 @@
 ## Getting Sportal Running  
 
 1) The first thing you will want to do when getting started with Sportal, is to download the latest sportal release from the [releases](https://github.com/eapowertools/sportal/releases/latest) page.  
-- for Windows users download the `sportal.exe` file
-- for OsX users, download the `sportal` binary
+>- for Windows users download the `sportal.exe` file  
+>- for OsX users, download the `sportal` binary  
 *if you want a release for another operating system, please reach out to the project owner*  
 
 2) Once sportal.exe is downloaded, you can double click the executable to lauch the application.A window should appear with some text, and at that point you can open a web browser and navigate to `http://localhost:8080`.  
