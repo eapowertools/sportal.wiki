@@ -1,4 +1,4 @@
-When it comes to customizing the users shown in Sportal, you can supply a `users.json` file along side the executable which will then get loaded to generate the portal users. The `users.json` file must a JSON formatted document that outlines the users to be shown.  
+When it comes to customizing the users shown in Sportal, you can supply a `users.json` file along side the executable which will then get loaded to generate the portal users. Simply just create the file, and it will be loaded automatically if it exists. The `users.json` file must a JSON formatted document that outlines the users to be shown.  
 
 The format for a file to load a single users looks as followed:  
 ```
