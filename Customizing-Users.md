@@ -19,8 +19,16 @@ The fields are as followed:
 - **subject**  *(optional)*  
     The subject is the unique identifier for a user within your SaaS tenant. This is the field that is used to determine uniqueness for mananging licenses and roles. If none is supplied, a subject will be generated from the **name** field.    
 - **name**  *(manditory)*  
-        The name!  
+    This is the name of the Sportal user you want to appear both in Sportal and in your tenant. It is also used to generate some of the other fields if they are not provided.  
 - **email**  *(optional)*  
+    Emails simply just appear in the tenant under a user's setting page, but in the case of Sportal, they are not actually used for anything. These do NOT need to be valid, and will be generated automatically from the name if not provided in the file.  
+- **title**  *(manditory)*  
+    A users title is what appears on the Sportal main page and helps indentify the type of user (given the groups).  
+- **biography**  *(optional)*  
+    This free form text field is a little snippit that appears in Sportal to give some information around a user, if left blank, nothing will appear.  
+- **image**  *(optional)*  
+        The email!  
+- **groups**  *(manditory)*  
         The email!  
 
 Here is an example `users.json` file you can copy and edit to create your own users in Sportal!
