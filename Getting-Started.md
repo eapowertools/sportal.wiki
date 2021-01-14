@@ -1,5 +1,5 @@
 ## Prerequisites  
-- JWT authentication must be enabled on your tenant, reach out to Jeffrey Goldberg with your **license number** if this is not done  
+- JWT authentication must be enabled on your tenant, reach out to Jeffrey Goldberg with your **license number** if this is not done. If you are not sure how to find your license number, check out the [FAQ](https://github.com/eapowertools/sportal/wiki/Troubleshooting-FAQ)  
 - `Enable creation of groups` setting needs to be toggled on in your tenant. This can be found in the Management Console under `Configuration -> Settings`  
 ![Enable creation of groups](imgs/groupsSetting.png)  
 
