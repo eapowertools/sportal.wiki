@@ -1,7 +1,7 @@
 **Where do I find my license number? I just have a Signed License Key!**  
 > The signed license key (SLK) is actually just a JSON Web Token which has the license number (in format `0000 0000 0000 0000`) embedded in it. To get your license number FROM your SLK, you can decode it on your machine or reference it via [http://rd-ghd-sld.rdlund.qliktech.com:3000/](http://rd-ghd-sld.rdlund.qliktech.com:3000/).  
-<br>
-<br>
+<br>  
+<br>  
 **I'm using Sportal in a workshop, is there anything I need to consider?**  
 > Yes! The recommendation is to have it running on a single box, and send out the URL for that box for people to access Sporta. Note you'll have to add the URL to the `Web Integration` section in your tenant.  
 
