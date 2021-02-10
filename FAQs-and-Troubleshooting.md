@@ -7,4 +7,4 @@
 > Yes! The recommendation is to have it running on a single box, and send out the URL for that box for people to access Sporta. Note you'll have to add the URL to the `Web Integration` section in your tenant.  
 
 ##### IMPORTANT:  
-_After configuration, run sportal with the command line argument_ `--hidesettings` _to hide the setting icon. This way users cannot get access to the certificate which could then give them access to the whole environment._  
+_After configuration, run sportal with the command line argument_ `--hidesettings` _to hide the setting icon. This way users cannot change the Sportal configuration._  
