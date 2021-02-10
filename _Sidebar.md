@@ -7,6 +7,6 @@
     - [Sharing Tenant Config](https://github.com/eapowertools/sportal/wiki/Sharing-Tenant-Config)  
     - [Customizing Users](https://github.com/eapowertools/sportal/wiki/Customizing-Users)  
 
-[**Troubleshooting/FAQ**](https://github.com/eapowertools/sportal/wiki/Troubleshooting-FAQ)  
+[**FAQs/Troubleshooting**](https://github.com/eapowertools/sportal/wiki/FAQs-and-Troubleshooting)  
 
 [**Example Tenant Setup**](https://github.com/eapowertools/sportal/wiki/Example-Tenant-Setup)
