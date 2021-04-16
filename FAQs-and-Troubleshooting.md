@@ -1,5 +1,5 @@
 **Where do I find my license number? I just have a Signed License Key!**  
-> The signed license key (SLK) is actually just a JSON Web Token which has the license number (in format `0000 0000 0000 0000`) embedded in it. To get your license number FROM your SLK, you can decode it on your machine or reference it via [http://rd-ghd-sld.rdlund.qliktech.com:3000/](http://rd-ghd-sld.rdlund.qliktech.com:3000/).  
+> The signed license key (SLK) is actually just a JSON Web Token which has the license number (in format `0000 0000 0000 0000`) embedded in it. To get your license number FROM your SLK, you can decode it on your machine or reference it via [http://rd-supweb01.rdlund.qliktech.com:3000/](http://rd-supweb01.rdlund.qliktech.com:3000/).  
 <br>  
 <br>  
   
