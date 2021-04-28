@@ -8,4 +8,4 @@ The certificate path is relative to the location of the sportal executable, or c
 
 Also note that any special characters may need to be escaped depending on your operating system, for example `!` may have to be written as `\!`.
 
-_NOTE:_ The default port when running over HTTPS is `8443` __**NOT**__ `8080`. You can override this with the `--port` command line argument.  
+_NOTE:_ The default port when running over HTTPS is `8443` _**NOT**_ `8080`. You can override this with the `--port` command line argument.  
