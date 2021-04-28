@@ -6,4 +6,4 @@ Example: `>sportal.exe --certificate myCertificate.pfx certPassword` or `>sporta
 
 The certificate path is relative to the location of the sportal executable, or can be an absolute path. The certificate **MUST** be a .pfx file that is password protected and the password must follow the path in the command line arguments.
 
-Also note that any special characters may need to be escaped depending on your operating system, for example `!` may have to be written as `\\!'.  
+Also note that any special characters may need to be escaped depending on your operating system, for example `!` may have to be written as `\\!`.  
