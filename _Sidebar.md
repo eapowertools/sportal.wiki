@@ -6,6 +6,7 @@
     - [Change Listening Port](https://github.com/eapowertools/sportal/wiki/Change-Listening-Port)  
     - [Sharing Tenant Config](https://github.com/eapowertools/sportal/wiki/Sharing-Tenant-Config)  
     - [Customizing Users](https://github.com/eapowertools/sportal/wiki/Customizing-Users)  
+    - [Enabling HTTPS](https://github.com/eapowertools/sportal/wiki/Enabling-HTTPS)  
 
 [**FAQs/Troubleshooting**](https://github.com/eapowertools/sportal/wiki/FAQs-and-Troubleshooting)  
 
