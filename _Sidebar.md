@@ -7,6 +7,7 @@
     - [Sharing Tenant Config](https://github.com/eapowertools/sportal/wiki/Sharing-Tenant-Config)  
     - [Customizing Users](https://github.com/eapowertools/sportal/wiki/Customizing-Users)  
     - [Enabling HTTPS](https://github.com/eapowertools/sportal/wiki/Enabling-HTTPS)  
+    - [Enabling Export Certificate](https://github.com/eapowertools/sportal/wiki/Enabling-Export-Certificate)  
 
 [**FAQs/Troubleshooting**](https://github.com/eapowertools/sportal/wiki/FAQs-and-Troubleshooting)  
 
