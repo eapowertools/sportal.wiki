@@ -1,6 +1,6 @@
-If you would like the ability to export the certificate used to generate the JSON Web Token, you can able this at runtime using a runtime flag.
+If you would like the ability to export the certificate used to generate the JSON Web Token, you are able to do this at runtime using a runtime flag.
 
-Use  the `--enablecertificateexport` flag.
+Use the `--enablecertificateexport` flag.
 
 Example: `>sportal.exe --enablecertificateexport`
 
