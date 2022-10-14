@@ -27,7 +27,7 @@ The fields are as followed:
 - **biography**  *(optional)*  
     This free form text field is a little snippit that appears in Sportal to give some information around a user, if left blank, nothing will appear.  
 - **image**  *(optional)*  
-    Images can either be a base64 encoded .png string, OR a filename pointing to an image relative to the location of the file. The following file types are supported: `.jpg`, `.jpeg`, `.png`, `.tiff`, and `.bmp`.  
+    Images can either be a base64 encoded .png string, a path pointing to a relative or absolute location of an image file, OR an image hosted over http(s). The following file types are supported: `.jpg`, `.jpeg`, `.png`, `.tiff`, and `.bmp`.  
 **NOTE:** _if you use a publicly accessible URL, the image will ALSO appear in your tenant._  
 - **groups**  *(manditory)*  
     The groups are arguably the most important part of the configuration file. They determine what groups get passed your SaaS tenant (which will then determine access among other things).  
