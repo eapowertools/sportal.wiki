@@ -1,3 +1,12 @@
+**I can't seem to download or run sportal due to my computer not trusting the executable! What do I do?**  
+> There are 2 parts to this, Google Chrome possibly blocking the download, and Microsoft Windows Defender blocking the execution of the application. With Chrome, you may receive a 'Suspicious download blocked' in the downloads menu.  
+![Download Blocked](imgs/chromeBlocked01.png)  
+> Click on the right pointing triangle, which will then allow you to download the suspicious file anyway.
+![Download Anyway](imgs/chromeBlocked02.png)  
+> jkdlsfj  
+<br>  
+<br>  
+
 **Where do I find my Signed License Key?**  
 > Your signed license key can be retrieved from the `/api/v1/licenses/overview` endpoint. The full URL will be `http://tenantName.region.qlikcloud.com/api/v1/licenses/overview`.  
 <br>  
