@@ -3,7 +3,12 @@
 ![Download Blocked](imgs/chromeBlocked01.png)  
 > Click on the right pointing triangle, which will then allow you to download the suspicious file anyway.
 ![Download Anyway](imgs/chromeBlocked02.png)  
-> jkdlsfj  
+>  
+> When it comes to Windows Defender, you need to 'unblock' the file so it can be executed on your machine. You can do this by going to the file properties.  
+![File Properties](imgs/windowsBlocked01.png)  
+> In the properties window, click the 'Unblock' toggle in the General tab under Security.  
+![Unblock File](imgs/windowsBlocked02.png)  
+> At this point, you should be able to run Sportal!  
 <br>  
 <br>  
 
