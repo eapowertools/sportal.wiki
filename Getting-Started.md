@@ -3,10 +3,10 @@
 - A Qlik Tenant
 - `Tenant Admin` role on the tenant
 - JWT authentication must be enabled on your tenant, it should be enabled, but you might have to reach out to support if you are on an old tenant with this not enabled. If you are not sure how to find your license number, check out the [FAQ](https://github.com/eapowertools/sportal/wiki/Troubleshooting-FAQ)
-- `Creation of groups` setting must be enabled on the tenant. This can be found under `Settings` on the `Qlik Administration` page.
+- An API Key. Instructions can be found [here](https://qlik.dev/authenticate/api-key/generate-your-first-api-key/).
+- `Creation of groups` setting must be enabled on the tenant. This can be found under `Settings` on the `Qlik Administration` page.  
   `Settings -> Feature control -> Creation of groups`  
   ![Enable creation of groups](imgs/groupsSetting.png)
-- An API Key. Instructions can be found [here](https://qlik.dev/authenticate/api-key/generate-your-first-api-key/).
 
 ## Getting Sportal Running
 
