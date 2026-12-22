@@ -4,6 +4,6 @@ Use the `--enablecertificateexport` flag.
 
 Example: `>sportal.exe --enablecertificateexport`
 
-A `Export Certificate` button will appear on the bottom left corner of the settings dialog. Clicking this will download the certificate to your local machine.
+A `Export Certificate` button will appear beside the tenant in the tenants list in the settings dialog. Clicking this will download the certificate to your local machine.
 
-_NOTE:_ This is hidden behind a runtime flag because this should **NOT** be enabled by default. Exposing this to other users does pose a security threat.  
+_NOTE:_ This is hidden behind a runtime flag because this should **NOT** be enabled by default. Exposing this to other users does pose a security threat.
