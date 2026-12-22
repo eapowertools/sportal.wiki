@@ -1,7 +1,7 @@
 When it comes to managing the users shown in Sportal, you have the ability to add from a 'preset' list of users (great for demoing), or adding your own custom user (great for testing). You start by clicking the `Add user` button, which will open the `New user` dialog screen.
 ![New user](imgs/newUser.png)
 
-On this page, you can add one of the default personas (listed below), or your own user.
+On this page, you can add one of the default personas (listed below), or your own user.  
 **Personas:**
 
 ```
