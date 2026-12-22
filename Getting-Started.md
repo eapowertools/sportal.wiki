@@ -36,7 +36,7 @@ _if you already have an application running on port 8080, or would like to speci
 
 3. The API key for your respective tenant can be pasted in here. If you need help generating an API key, look at the link above in the `Prerequisites`.
 
-4. Once the hostname and API key havee= been entered, click the `Add tenant` button.
+4. Once the hostname and API key have been entered, click the `Add tenant` button.
 
 5. Assuming everything is correct, you will have to wait a moment for sportal to configure the tenant. Once this is done, your screen should look like below, and you can close this pane.
    ![Tenant List](imgs/tenantList.png)
