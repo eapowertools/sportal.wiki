@@ -19,7 +19,7 @@ _if you are looking for a release for another operating system, please reach out
 2.  For both Windows and osX, simply just download the respective file, and double click on it to get it running. After that, open your browser of choice and navigate to `http://localhost:8080`. Below are operating specific instructions as well as if you want to run Sportal via the command line/terminal.
 
     #### Windows
-    - The first time you run the application, you may get a Windows Defender popup - select `More Info -> Run Anyway`. You should not be prompted for this again.
+    - The first time you run the application, you may get a Windows Defender popup - select `More Info -> Run Anyway`. You should not be prompted for this again. If the application is _entirely_ blocked, please head over to the FAQ to learn how to bypass the default windows security for the executable [here](https://github.com/eapowertools/sportal/wiki/FAQs-and-Troubleshooting).
     - To run sportal via command line, simply navigate to the folder where the executable resides and enter `sportal.exe` into the prompt.
 
     #### osX
