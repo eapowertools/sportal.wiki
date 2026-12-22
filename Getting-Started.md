@@ -2,7 +2,6 @@
 
 - A Qlik Tenant
 - `Tenant Admin` role on the tenant
-- JWT authentication must be enabled on your tenant, it should be enabled, but you might have to reach out to support if you are on an old tenant with this not enabled. If you are not sure how to find your license number, check out the [FAQ](https://github.com/eapowertools/sportal/wiki/Troubleshooting-FAQ)
 - An API Key. Instructions can be found [here](https://qlik.dev/authenticate/api-key/generate-your-first-api-key/).
 - `Creation of groups` setting must be enabled on the tenant. This can be found under `Settings` on the `Qlik Administration` page.  
   `Settings -> Feature control -> Creation of groups`  
@@ -11,10 +10,11 @@
 ## Getting Sportal Running
 
 1. The first thing you will want to do when getting started with Sportal, is to download the latest sportal release from the [releases](https://github.com/eapowertools/sportal/releases/latest) page.
-   - for Windows users download the `sportal.exe` file
-   - for OsX users, download the `sportal` binary
+   - for Windows x64 users download the `sportal.exe` file
+   - for macOS arm64 users, download the `sportal-arm64` binary
+   - for macOS x64 (intel) users, download the `sportal-x64` binary
 
-_if you are looking for a release for another operating system, please reach out to the package owner_
+_if you are looking for a release for another operating system, please reach out to the project owner_
 
 2.  For both Windows and osX, simply just download the respective file, and double click on it to get it running. After that, open your browser of choice and navigate to `http://localhost:8080`. Below are operating specific instructions as well as if you want to run Sportal via the command line/terminal.
 
